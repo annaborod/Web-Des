@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floreria — Квіти & Букети</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ═══════ HEADER ═══════ -->
+  <header class="header" id="top">
+    <a href="#" class="logo">
+      <span class="logo__flower">✿</span>
+      <span class="logo__text">Floreria</span>
+    </a>
+    <nav class="nav" aria-label="Навігація">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#catalog">Каталог</a></li>
+        <li><a class="nav__link" href="#builder">Конструктор</a></li>
+        <li><a class="nav__link" href="#why">Про нас</a></li>
+        <li><a class="nav__link" href="#order">Замовити</a></li>
+      </ul>
+    </nav>
+    <a href="#order" class="btn btn--rose header__cta">Замовити букет</a>
+  </header>
+
+  <main>
+
+    <!-- ═══════ HERO ═══════ -->
+    <section class="hero" aria-labelledby="hero-title">
+
+      <div class="hero__deco hero__deco--1" aria-hidden="true">✿</div>
+      <div class="hero__deco hero__deco--2" aria-hidden="true">❀</div>
+      <div class="hero__deco hero__deco--3" aria-hidden="true">✾</div>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__label">Квіткова майстерня · Київ</p>
+          <h1 class="hero__title" id="hero-title">
+            Квіти,<br>
+            <em>що говорять</em><br>
+            за вас
+          </h1>
+          <p class="hero__sub">
+            Авторські букети ручної роботи. Свіжі квіти щодня.
+            Доставка по Києву за 2 години.
+          </p>
+          <div class="hero__actions">
+            <a href="#builder" class="btn btn--ivory">Зібрати букет →</a>
+            <a href="#catalog" class="btn btn--ghost">Переглянути каталог</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="bouquet-preview">
+            <div class="bouquet-preview__wrap">
+              <span class="bp bp--1">🌹</span>
+              <span class="bp bp--2">🌸</span>
+              <span class="bp bp--3">🌿</span>
+              <span class="bp bp--4">💐</span>
+              <span class="bp bp--5">🌷</span>
+              <span class="bp bp--6">🌼</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__stats">
+        <div class="hero__stat"><strong>500+</strong><span>задоволених клієнтів</span></div>
+        <div class="hero__stat-sep" aria-hidden="true">✿</div>
+        <div class="hero__stat"><strong>50+</strong><span>видів квітів</span></div>
+        <div class="hero__stat-sep" aria-hidden="true">✿</div>
+        <div class="hero__stat"><strong>3 роки</strong><span>на ринку</span></div>
+        <div class="hero__stat-sep" aria-hidden="true">✿</div>
+        <div class="hero__stat"><strong>2 год</strong><span>доставка по Києву</span></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Троянди</span><span class="sep">✿</span>
+        <span>Піони</span><span class="sep">✿</span>
+        <span>Лілії</span><span class="sep">✿</span>
+        <span>Орхідеї</span><span class="sep">✿</span>
+        <span>Тюльпани</span><span class="sep">✿</span>
+        <span>Хризантеми</span><span class="sep">✿</span>
+        <span>Гербери</span><span class="sep">✿</span>
+        <span>Іриси</span><span class="sep">✿</span>
+        <span>Троянди</span><span class="sep">✿</span>
+        <span>Піони</span><span class="sep">✿</span>
+        <span>Лілії</span><span class="sep">✿</span>
+        <span>Орхідеї</span><span class="sep">✿</span>
+        <span>Тюльпани</span><span class="sep">✿</span>
+        <span>Хризантеми</span><span class="sep">✿</span>
+        <span>Гербери</span><span class="sep">✿</span>
+        <span>Іриси</span><span class="sep">✿</span>
+      </div>
+    </div>
+
+    <!-- ═══════ CATALOG ═══════ -->
+    <section class="catalog section" id="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+
+        <div class="section-head">
+          <span class="section-eyebrow">Наш каталог</span>
+          <h2 class="section-title" id="catalog-title">Свіжі квіти</h2>
+          <p class="section-sub">Тільки найсвіжіші квіти від перевірених постачальників</p>
+        </div>
+
+        <!-- Фільтри додаються JS -->
+        <div id="catalog-filter" class="filter-bar" role="group" aria-label="Фільтр за категорією"></div>
+
+        <div class="flowers-grid" id="flowers-grid">
+
+          <article class="flower-card" data-cat="Троянди" data-price="85">
+            <div class="flower-card__img">🌹</div>
+            <div class="flower-card__body">
+              <span class="flower-card__cat">Троянди</span>
+              <h3 class="flower-card__name">Червона троянда</h3>
+              <p class="flower-card__desc">Класична символ любові. Сорт Red Naomi, голландського походження.</p>
+              <div class="flower-card__foot">
+                <span class="flower-card__price">85 грн/шт</span>
+                <button class="btn btn--sm btn--rose add-to-builder" data-name="Червона троянда" data-emoji="🌹" data-price="85">+ До букету</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flower-card" data-cat="Троянди" data-price="75">
+            <div class="flower-card__img">🥀</div>
+            <div class="flower-card__body">
+              <span class="flower-card__cat">Троянди</span>
+              <h3 class="flower-card__name">Рожева троянда</h3>
+              <p class="flower-card__desc">Ніжна та романтична. Ідеальна для весільних букетів.</p>
+              <div class="flower-card__foot">
+                <span class="flower-card__price">75 грн/шт</span>
+                <button class="btn btn--sm btn--rose add-to-builder" data-name="Рожева троянда" data-emoji="🥀" data-price="75">+ До букету</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flower-card" data-cat="Піони" data-price="120">
+            <div class="flower-card__img">🌸</div>
+            <div class="flower-card__body">
+              <span class="flower-card__cat">Піони</span>
+              <h3 class="flower-card__name">Піон Sara Bernhardt</h3>
+              <p class="flower-card__desc">Розкішний піон з ніжно-рожевими пелюстками. Доступний травень–червень.</p>
+              <div class="flower-card__foot">
+                <span class="flower-card__price">120 грн/шт</span>
+                <button class="btn btn--sm btn--rose add-to-builder" data-name="Піон Sara Bernhardt" data-emoji="🌸" data-price="120">+ До букету</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flower-card" data-cat="Тюльпани" data-price="45">
+            <div class="flower-card__img">🌷</div>
+            <div class="flower-card__body">
+              <span class="flower-card__cat">Тюльпани</span>
+              <h3 class="flower-card__name">Тюльпан Holland Beauty</h3>
+              <p class="flower-card__desc">Яскраво-рожевий голландський тюльпан. Весняний настрій у кожному стеблі.</p>
+              <div class="flower-card__foot">
+                <span class="flower-card__price">45 грн/шт</span>
+                <button class="btn btn--sm btn--rose add-to-builder" data-name="Тюльпан Holland Beauty" data-emoji="🌷" data-price="45">+ До букету</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flower-card" data-cat="Лілії" data-price="95">
+            <div class="flower-card__img">💐</div>
+            <div class="flower-card__body">
+              <span class="flower-card__cat">Лілії</span>
+              <h3 class="flower-card__name">Лілія Oriental</h3>
+              <p class="flower-card__desc">Вишуканий аромат та великі квіти. Стає окрасою будь-якого букету.</p>
+              <div class="flower-card__foot">
+                <span class="flower-card__price">95 грн/шт</span>
+                <button class="btn btn--sm btn--rose add-to-builder" data-name="Лілія Oriental" data-emoji="💐" data-price="95">+ До букету</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flower-card" data-cat="Хризантеми" data-price="55">
+            <div class="flower-card__img">🌼</div>
+            <div class="flower-card__body">
+              <span class="flower-card__cat">Хризантеми</span>
+              <h3 class="flower-card__name">Хризантема кущова</h3>
+              <p class="flower-card__desc">Довго тримається у вазі — до 3 тижнів. Символ довголіття.</p>
+              <div class="flower-card__foot">
+                <span class="flower-card__price">55 грн/шт</span>
+                <button class="btn btn--sm btn--rose add-to-builder" data-name="Хризантема кущова" data-emoji="🌼" data-price="55">+ До букету</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flower-card" data-cat="Декор" data-price="30">
+            <div class="flower-card__img">🌿</div>
+            <div class="flower-card__body">
+              <span class="flower-card__cat">Декор</span>
+              <h3 class="flower-card__name">Евкаліпт</h3>
+              <p class="flower-card__desc">Ароматне зелене листя. Чудово доповнює будь-який квітковий букет.</p>
+              <div class="flower-card__foot">
+                <span class="flower-card__price">30 грн/шт</span>
+                <button class="btn btn--sm btn--rose add-to-builder" data-name="Евкаліпт" data-emoji="🌿" data-price="30">+ До букету</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flower-card" data-cat="Орхідеї" data-price="150">
+            <div class="flower-card__img">🪷</div>
+            <div class="flower-card__body">
+              <span class="flower-card__cat">Орхідеї</span>
+              <h3 class="flower-card__name">Орхідея Phalaenopsis</h3>
+              <p class="flower-card__desc">Екзотична елегантність. Ідеальний подарунок для особливого випадку.</p>
+              <div class="flower-card__foot">
+                <span class="flower-card__price">150 грн/шт</span>
+                <button class="btn btn--sm btn--rose add-to-builder" data-name="Орхідея Phalaenopsis" data-emoji="🪷" data-price="150">+ До букету</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ BOUQUET BUILDER ═══════ -->
+    <section class="builder section" id="builder" aria-labelledby="builder-title">
+      <div class="container">
+
+        <div class="section-head">
+          <span class="section-eyebrow">Інтерактивно</span>
+          <h2 class="section-title" id="builder-title">Конструктор букету</h2>
+          <p class="section-sub">Додавайте квіти з каталогу або звідси — і одразу бачте склад та вартість</p>
+        </div>
+
+        <div class="builder__grid">
+
+          <!-- Ліва: палітра квітів -->
+          <div class="builder__palette">
+            <h3 class="builder__sub">Оберіть квіти</h3>
+            <div class="palette-grid" id="palette-grid">
+              <!-- Заповнюється JS -->
+            </div>
+          </div>
+
+          <!-- Права: попередній перегляд букету -->
+          <div class="builder__preview">
+            <h3 class="builder__sub">Ваш букет</h3>
+            <div class="bouquet-display" id="bouquet-display">
+              <div class="bouquet-empty" id="bouquet-empty">
+                <span class="bouquet-empty__icon">💐</span>
+                <p>Додайте квіти, щоб зібрати букет</p>
+              </div>
+              <div class="bouquet-items" id="bouquet-items"></div>
+            </div>
+            <div class="bouquet-footer">
+              <div class="bouquet-total">
+                <span>Разом:</span>
+                <strong id="bouquet-total-price">0 грн</strong>
+              </div>
+              <div class="bouquet-actions">
+                <button class="btn btn--ghost btn--sm" id="bouquet-clear">Очистити</button>
+                <button class="btn btn--rose" id="bouquet-order">Замовити цей букет →</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ WHY US ═══════ -->
+    <section class="why section" id="why" aria-labelledby="why-title">
+      <div class="container">
+
+        <div class="section-head">
+          <span class="section-eyebrow">Чому ми</span>
+          <h2 class="section-title" id="why-title">З любов'ю до кожного букету</h2>
+        </div>
+
+        <div class="why__grid">
+          <div class="why-card reveal">
+            <div class="why-card__icon">🌱</div>
+            <h3>Свіжість гарантована</h3>
+            <p>Квіти надходять від перевірених постачальників щодня вранці. Ніякого складу.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-card__icon">✂️</div>
+            <h3>Ручна робота</h3>
+            <p>Кожен букет збирає флорист з досвідом. Ми звертаємо увагу на кожну деталь.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-card__icon">🚗</div>
+            <h3>Швидка доставка</h3>
+            <p>Доставляємо по Києву за 2 години. Можна замовити до конкретного часу.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-card__icon">💬</div>
+            <h3>Персональний підхід</h3>
+            <p>Розкажіть про привід — ми підберемо ідеальний варіант або зберемо на замовлення.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════ ORDER FORM ═══════ -->
+    <section class="order section" id="order" aria-labelledby="order-title">
+      <div class="container">
+
+        <div class="section-head">
+          <span class="section-eyebrow">Замовлення</span>
+          <h2 class="section-title" id="order-title">Зробити замовлення</h2>
+          <p class="section-sub">Заповніть форму — ми зв'яжемося протягом 15 хвилин</p>
+        </div>
+
+        <!-- Форма будується JS -->
+        <div id="order-form-mount"></div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════ FOOTER ═══════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__flower">✿</span>
+        <span class="logo__text">Floreria</span>
+      </div>
+      <p class="footer__copy">© <span id="footer-year">2025</span> Floreria. Квіти з душею.</p>
+      <p class="footer__lab">ЛР 6 — Бородавка Анна</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Прокрутити вгору">↑</button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
